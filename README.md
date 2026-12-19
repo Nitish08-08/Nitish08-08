@@ -18,6 +18,8 @@
 ---
 
 ### 👨‍💻 About Me
+- 🌍 **Open Source:** Contributing to community-driven projects, with a focus on GSoC, Summer of Bitcoin and C4GT.
+- 🧠 **Problem Solving:** Strengthening algorithms and data structures through consistent practice on LeetCode and Codeforces.
 - 🔭 Currently working on: **AgentShield (MCP Security Gateway for AI Agents)**
 - 🌱 Learning: **Model Context Protocol (MCP), LangGraph, RAG & System Design**
 - 💬 Ask me about: **DSA (800+ problems), Full-Stack (React, Node.js, Django), Docker & Azure**
