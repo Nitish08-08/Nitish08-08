@@ -43,6 +43,16 @@
   <img src="https://streak-stats.demolab.com?user=Nitish08-08&theme=tokyonight&hide_border=true&border_radius=10" />
 </p>
 
+### 📈 Contribution Activity Graph
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Nitish08-08&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph" />
+</p>
+
+### 🏆 Achievements
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Nitish08-08&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" />
+</p>
+
 ---
 
 <p align="center">
