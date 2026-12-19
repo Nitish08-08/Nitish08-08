@@ -1,12 +1,12 @@
 # Hi there, I'm Nitish Kumar 👋
-I am an assiduous 3rd year B.Tech student and developer at IIITDM Jabalpur. I have a strong avidity for building efficient applications, solving complex algorithmic challenges, and actively contributing to the open-source ecosystem.
+I am an assiduous 3rd B.Tech student and developer. I have a strong avidity for building efficient applications, solving complex algorithmic challenges, and actively contributing to the open-source ecosystem.
 
 **🌱 What I'm currently up to:**
-*   **Open Source:** Actively contributing to open-source repositories (**10+ merged PRs**) and building **AgentShield** (MCP security gateway for AI agents).
+*   **Open Source:** Actively contributing to projects and focusing on programs like GSoC, Summer of Bitcoin, and C4GT.
   
-*   **Problem Solving:** Consistently leveling up my competitive programming skills on **LeetCode (Knight, 1860+)**, **CodeChef (3★, 1650+)**, and **Codeforces (Pupil, 1300+)** with **800+ problems solved**.
+*   **Problem Solving:** Consistently leveling up my competitive programming skills on platforms like LeetCode and Codeforces.
   
-*   **Development:** Working on full-stack applications (`React`, `Node.js`, `Django`, `FastAPI`), cloud deployments (`Azure`, `Docker`), and AI/ML systems.
+*   **Development:** Working on embedded systems, adaptive UI layouts, and database management architectures.
 
 💻 Open Source Contributor  
 🏆 Competitive Programmer  
