@@ -1,63 +1,60 @@
-# Hi there, I'm Nitish Kumar 👋
-I am an assiduous 3rd B.Tech student and developer. I have a strong avidity for building efficient applications, solving complex algorithmic challenges, and actively contributing to the open-source ecosystem.
+<!-- Animated header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hi%2C%20I'm%20Nitish%20Kumar&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20Learner%20%7C%20Builder&descAlignY=58&descSize=18" />
+</p>
 
-**🌱 What I'm currently up to:**
-*   **Open Source:** Actively contributing to projects and focusing on programs like GSoC, Summer of Bitcoin, and C4GT.
-  
-*   **Problem Solving:** Consistently leveling up my competitive programming skills on platforms like LeetCode and Codeforces.
-  
-*   **Development:** Working on embedded systems, adaptive UI layouts, and database management architectures.
+<!-- Typing animation -->
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Building+cool+things+with+code;Open+source+enthusiast+(10%2B+PRs);800%2B+DSA+problems+solved" alt="Typing SVG" />
+  </a>
+</p>
 
-💻 Open Source Contributor  
-🏆 Competitive Programmer  
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Nitish08-08&label=Profile%20views&color=0e75b6&style=flat-square" />
+  <img src="https://img.shields.io/github/followers/Nitish08-08?style=flat-square&logo=github&color=2c5364" />
+</p>
 
+---
 
-📫 Let's Connect:
+### 👨‍💻 About Me
+- 🔭 Currently working on: **AgentShield (MCP Security Gateway for AI Agents)**
+- 🌱 Learning: **Model Context Protocol (MCP), LangGraph, RAG & System Design**
+- 💬 Ask me about: **DSA (800+ problems), Full-Stack (React, Node.js, Django), Docker & Azure**
+- 📫 Reach me: [nitishsahani0708@gmail.com](mailto:nitishsahani0708@gmail.com) | [LinkedIn](https://linkedin.com/in/nitish-sahani-020743320)
 
-LinkedIn: https://www.linkedin.com/in/nitish-sahani-020743320
+---
 
-Email: nitishsahani0708@gmail.com
+### 🛠️ Tech Stack
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,py,cpp,c,js,ts,go,php,react,nodejs,express,django,fastapi,postgres,mysql,mongodb,supabase,docker,azure,linux,git,github,pytorch,tensorflow&theme=dark" />
+</p>
 
-[![GitHub Stats](https://gh-readme-profile.vercel.app/api?username=Nitish08-08&theme=tokyonight)](https://github.com/Nitish08-08)
+---
 
-## 🔥 Contribution Streak
-[![GitHub Streak](https://streak-stats.demolab.com/?user=Nitish08-08&theme=tokyonight)](https://git.io/streak-stats)
+### 📊 GitHub Stats
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Nitish08-08&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nitish08-08&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+</p>
 
-## 📈 Contribution Graph
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Nitish08-08&theme=tokyo-night)
+### 🔥 Contribution Streak
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Nitish08-08&theme=tokyonight&hide_border=true&border_radius=10" />
+</p>
 
-## 🛠️ Tech Stack
+### 📈 Contribution Activity Graph
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Nitish08-08&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph" />
+</p>
 
-### 💻 Languages
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B)
-![C](https://img.shields.io/badge/C-555555?style=flat&logo=c)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python)
-![Java](https://img.shields.io/badge/Java-007396?style=flat&logo=openjdk)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php)
-![Go](https://img.shields.io/badge/Golang-00ADD8?style=flat&logo=go)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3)
+### 🏆 Achievements
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Nitish08-08&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" />
+</p>
 
-### ⚙️ Frameworks & Libraries
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js)
-![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow)
+---
 
-### 🗄 Databases
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase)
-
-### 🛠 Developer Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman)
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" />
+</p>
