@@ -1,10 +1,12 @@
-# 💫 About Me:
+# Hi there, I'm Nitish Kumar 👋
+I am an assiduous 3rd year B.Tech student and developer at [IIITDM Jabalpur](https://iiitdmj.ac.in). I have a strong avidity for building efficient applications, solving complex algorithmic challenges, and actively contributing to the open-source ecosystem.
 
-- 🔭 Currently pursuing my Bachelors in Computer Science [![@IIITDMJ](https://img.shields.io/badge/@IIITDMJ-8A2BE2)](https://iiitdmj.ac.in)
-- 💻 Open Source Contributor with **10+ merged pull requests** across multiple repositories
-- 🏆 Competitive Programmer with **800+ problems solved** — **LeetCode Knight (1860+)**, **CodeChef 3★ (1650+)**, **Codeforces Pupil (1300+)**
-- 👨🏽‍💻 Interested in Full-Stack Development, AI Agents (MCP), Cloud Technologies, and Machine Learning
-- 📫 Email me at [nitishsahani0708@gmail.com](mailto:nitishsahani0708@gmail.com)
+**🌱 What I'm currently up to:**
+* **Open Source:** Actively contributing to open-source repositories (**10+ merged PRs**) and building **AgentShield** (MCP security gateway for AI agents).
+* **Problem Solving:** Consistently leveling up my competitive programming skills on **LeetCode (Knight, 1860+)**, **CodeChef (3★, 1650+)**, and **Codeforces (Pupil, 1300+)** with **800+ problems solved**.
+* **Development:** Building full-stack applications (`React`, `Node.js`, `Django`, `FastAPI`) and AI/ML systems.
+
+📫 Email me at [nitishsahani0708@gmail.com](mailto:nitishsahani0708@gmail.com)
 
 ## 🌐 Socials:
 
