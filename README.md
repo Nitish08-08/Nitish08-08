@@ -16,12 +16,10 @@
 
 # 📊 GitHub Stats:
 
-![](https://github-readme-stats.vercel.app/api?username=Nitish08-08&theme=algolia&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Nitish08-08&theme=algolia&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Nitish08-08&theme=gruvbox&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Nitish08-08&theme=algolia&hide_border=true&include_all_commits=true&count_private=true)](https://github.com/Nitish08-08)<br/>
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Nitish08-08&theme=algolia&hide_border=true)](https://github.com/Nitish08-08)<br/>
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Nitish08-08&theme=gruvbox&hide_border=true&include_all_commits=true&count_private=true&layout=compact)](https://github.com/Nitish08-08?tab=repositories)
 
 ### 🔝 Top Contributed Repo
 
-![](https://github-contributor-stats.vercel.app/api?username=Nitish08-08&limit=5&theme=algolia&combine_all_yearly_contributions=true)
-
-![trophy](https://github-profile-trophy.vercel.app/?username=Nitish08-08&theme=gruvbox)
+[![Top Contributed Repo](https://github-contributor-stats.vercel.app/api?username=Nitish08-08&limit=5&theme=algolia&combine_all_yearly_contributions=true)](https://github.com/Nitish08-08?tab=repositories)
