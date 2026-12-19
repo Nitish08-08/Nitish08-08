@@ -19,7 +19,3 @@
 [![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Nitish08-08&theme=algolia&hide_border=true&include_all_commits=true&count_private=true)](https://github.com/Nitish08-08)<br/>
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Nitish08-08&theme=algolia&hide_border=true)](https://github.com/Nitish08-08)<br/>
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Nitish08-08&theme=gruvbox&hide_border=true&include_all_commits=true&count_private=true&layout=compact)](https://github.com/Nitish08-08?tab=repositories)
-
-### 📈 Contribution Graph
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Nitish08-08&theme=tokyo-night)](https://github.com/Nitish08-08)
